@@ -1,0 +1,15 @@
+# Virtual environment
+.venv/
+
+# IDE settings
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# ML training logs
+catboost_info/
+
+# Environment variables
+.env
