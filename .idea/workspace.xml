@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="f7ff1d23-1a67-4e65-96fa-b8f7b6d126b8" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/PythonProject.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BreastCancerPrediction/app.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BreastCancerPrediction/db.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BreastCancerPrediction/images/atal.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BreastCancerPrediction/images/atall.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BreastCancerPrediction/images/sambit.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BreastCancerPrediction/images/srikant.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="31KQNIPoWyWrsa5M6wjzxT8afcs" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;org.jetbrains.plugins.github.ui.GithubSettingsConfigurable&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  },
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;mysql&quot;
+    ]
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Srikant Mishra\PycharmProjects\PythonProject\BreastCancerPrediction\images" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-6a121458b545-JavaScript-PY-251.25410.159" />
+        <option value="bundled-python-sdk-e0ed3721d81e-36ea0e71a18c-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-251.25410.159" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="f7ff1d23-1a67-4e65-96fa-b8f7b6d126b8" name="Changes" comment="" />
+      <created>1755270243560</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1755270243560</updated>
+      <workItem from="1755270244647" duration="170000" />
+      <workItem from="1755445343109" duration="40000" />
+      <workItem from="1755448609296" duration="3947000" />
+      <workItem from="1755499087090" duration="404000" />
+      <workItem from="1755944365488" duration="4540000" />
+      <workItem from="1755960887853" duration="99000" />
+      <workItem from="1756013552099" duration="293000" />
+      <workItem from="1756046539721" duration="1192000" />
+      <workItem from="1756439251198" duration="938000" />
+      <workItem from="1756440257430" duration="106000" />
+      <workItem from="1757219755713" duration="5112000" />
+      <workItem from="1757593633227" duration="745000" />
+      <workItem from="1758972736138" duration="5698000" />
+      <workItem from="1759668990284" duration="3656000" />
+      <workItem from="1759720600181" duration="3050000" />
+      <workItem from="1759751998259" duration="1278000" />
+      <workItem from="1759807687949" duration="2751000" />
+      <workItem from="1759833763039" duration="4247000" />
+      <workItem from="1759903556661" duration="537000" />
+      <workItem from="1759926442986" duration="5780000" />
+      <workItem from="1759935042040" duration="624000" />
+      <workItem from="1759975623725" duration="1890000" />
+      <workItem from="1759980769195" duration="1526000" />
+      <workItem from="1759988547889" duration="650000" />
+      <workItem from="1760028559961" duration="6720000" />
+      <workItem from="1760077051808" duration="126000" />
+      <workItem from="1760097636924" duration="1290000" />
+      <workItem from="1760152550837" duration="3029000" />
+      <workItem from="1760158648045" duration="2680000" />
+      <workItem from="1760162016302" duration="625000" />
+      <workItem from="1760163207770" duration="1404000" />
+      <workItem from="1760177841559" duration="1418000" />
+      <workItem from="1760355576098" duration="3559000" />
+      <workItem from="1760537350956" duration="3363000" />
+      <workItem from="1760541154308" duration="474000" />
+      <workItem from="1760615499993" duration="1157000" />
+      <workItem from="1760632574749" duration="5586000" />
+      <workItem from="1764510871971" duration="2828000" />
+      <workItem from="1764520069171" duration="1666000" />
+      <workItem from="1764738053825" duration="1534000" />
+      <workItem from="1764770922485" duration="7338000" />
+      <workItem from="1764784217840" duration="1000" />
+      <workItem from="1764815053926" duration="7602000" />
+      <workItem from="1764824509719" duration="614000" />
+      <workItem from="1764825206188" duration="61000" />
+      <workItem from="1764863691666" duration="1898000" />
+      <workItem from="1764916060069" duration="208000" />
+      <workItem from="1764996400657" duration="643000" />
+      <workItem from="1765002486244" duration="97000" />
+      <workItem from="1765114979699" duration="776000" />
+      <workItem from="1765116386386" duration="1284000" />
+      <workItem from="1765169152608" duration="4209000" />
+      <workItem from="1765289980295" duration="2406000" />
+      <workItem from="1765301739877" duration="1059000" />
+      <workItem from="1765338586562" duration="4923000" />
+      <workItem from="1765374280396" duration="4512000" />
+      <workItem from="1765384982858" duration="1465000" />
+      <workItem from="1765415065781" duration="2785000" />
+      <workItem from="1765422102666" duration="5852000" />
+      <workItem from="1765431577860" duration="403000" />
+      <workItem from="1765979158877" duration="1085000" />
+      <workItem from="1765980288561" duration="3000" />
+      <workItem from="1766063154448" duration="1593000" />
+      <workItem from="1766076748958" duration="2513000" />
+      <workItem from="1766373027156" duration="2109000" />
+      <workItem from="1766378826371" duration="2149000" />
+      <workItem from="1769004976031" duration="2713000" />
+      <workItem from="1770187370274" duration="453000" />
+      <workItem from="1771953559062" duration="332000" />
+      <workItem from="1773891493938" duration="4477000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/main.py</url>
+          <line>8</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="jupyter-line">
+          <url>file://$PROJECT_DIR$/BreastCancerPrediction/atal.ipynb</url>
+          <line>9</line>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="jupyter-line">
+          <url>file://$PROJECT_DIR$/BreastCancerPrediction/atal.ipynb</url>
+          <line>707</line>
+          <option name="timeStamp" value="3" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="jupyter-line">
+          <url>file://$PROJECT_DIR$/BreastCancerPrediction/atal.ipynb</url>
+          <line>1097</line>
+          <option name="timeStamp" value="4" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="jupyter-line">
+          <url>file://$PROJECT_DIR$/BreastCancerPrediction/atal.ipynb</url>
+          <line>1156</line>
+          <option name="timeStamp" value="6" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="jupyter-line">
+          <url>file://$PROJECT_DIR$/BreastCancerPrediction/atal.ipynb</url>
+          <line>1163</line>
+          <option name="timeStamp" value="7" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="jupyter-line">
+          <url>file://$PROJECT_DIR$/BreastCancerPrediction/atal.ipynb</url>
+          <line>1851</line>
+          <option name="timeStamp" value="8" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="jupyter-line">
+          <url>file://$PROJECT_DIR$/BreastCancerPrediction/atal.ipynb</url>
+          <line>116</line>
+          <option name="timeStamp" value="9" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
